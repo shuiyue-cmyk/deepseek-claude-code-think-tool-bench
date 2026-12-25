@@ -45,6 +45,13 @@ ALL_MODES = {
         "use_think_tool": True,
         "effort": None,
     },
+    "C_disabled_baseline": {
+        "id": "C_disabled_baseline",
+        "label": "不开思考 (无思考工具)",
+        "proxy_spec": {"thinking": {"type": "disabled"}, "pop_output_config": True},
+        "use_think_tool": False,
+        "effort": None,
+    },
 }
 
 TWO_MODES = [ALL_MODES["A_max"], ALL_MODES["B_disabled_think_tool"]]
