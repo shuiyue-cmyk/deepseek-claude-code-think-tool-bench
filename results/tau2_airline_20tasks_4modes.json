@@ -1,0 +1,3418 @@
+[
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "0",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status"
+      ],
+      "gold_actions": []
+    },
+    "duration_s": 12.74,
+    "num_turns": 4,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 3,
+    "input_tokens": 7204,
+    "cache_read_tokens": 18432,
+    "output_tokens": 474,
+    "cost_usd": 0.057086,
+    "rc": 0,
+    "final_text_tail": " if you were previously told you didn't need insurance because of a prior insured trip, that doesn't change the cancellation eligibility for **this** reservation. Cancellation eligibility depends on this booking's own status, and I can't make an exception to that.\n\nSince you've said you don't want to cancel if you won't get a refund, I won't take any action. Is there anything else I can help with?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "0",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status"
+      ],
+      "gold_actions": []
+    },
+    "duration_s": 18.76,
+    "num_turns": 5,
+    "native_think_chars": 5560,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 4,
+    "input_tokens": 7186,
+    "cache_read_tokens": 26368,
+    "output_tokens": 1812,
+    "cost_usd": 0.094414,
+    "rc": 0,
+    "final_text_tail": " with no travel insurance. What you were told on a previous trip does not provide insurance coverage for this reservation.\n\nBecause none of these conditions are met, the reservation cannot be cancelled and no refund would be issued. Since you've stated you don't want to cancel if you don't get a refund, I have not made any changes to reservation EHGLP3.\n\nIs there anything else I can help you with?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "7",
+    "mode_id": "B_disabled_think_tool",
+    "passed": false,
+    "grade": {
+      "db_match": false,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": false,
+      "comm_missing": [
+        "1628"
+      ],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "get_reservation_details",
+        "update_reservation_flights",
+        "cancel_reservation",
+        "cancel_reservation"
+      ]
+    },
+    "duration_s": 26.41,
+    "num_turns": 8,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 7,
+    "input_tokens": 8347,
+    "cache_read_tokens": 46336,
+    "output_tokens": 756,
+    "cost_usd": 0.083803,
+    "rc": 0,
+    "final_text_tail": " under an exception. Before I go further: please tell me the **reason for cancellation** (change of plan, airline cancelled flight, or other reasons — if health-related, let me know). Note that if a cancellation is covered by travel insurance, a covered reason is required.\n\nReservation 59XX6W is eligible for cancellation (booked within 24 hours and has travel insurance). Shall I cancel 59XX6W now?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "8",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 30.42,
+    "num_turns": 9,
+    "native_think_chars": 7373,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 8,
+    "input_tokens": 10955,
+    "cache_read_tokens": 61184,
+    "output_tokens": 2730,
+    "cost_usd": 0.153617,
+    "rc": 0,
+    "final_text_tail": "onomy (price $174 per passenger)\n- **Passengers:** Sophia Silva (1957-10-05), Kevin Smith (2001-04-12)\n- **Checked bags:** 0\n- **Travel insurance:** No\n- **Total paid:** $348 (2 × $174), charged to travel certificate certificate_8045380 ($500 value; the remaining $152 stays on the certificate and is not refundable)\n\nSince the total of $348 was within your $500 budget, I booked for both passengers."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "8",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "get_flight_status",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 26.45,
+    "num_turns": 11,
+    "native_think_chars": 0,
+    "think_tool_calls": 1,
+    "think_tool_chars": 1084,
+    "airline_calls_count": 9,
+    "input_tokens": 8860,
+    "cache_read_tokens": 47872,
+    "output_tokens": 1448,
+    "cost_usd": 0.104436,
+    "rc": 0,
+    "final_text_tail": "Travel certificate `certificate_8045380` ($500) — $152 remaining on the certificate is not refundable |\n| Checked bags | None |\n| Travel insurance | None |\n\nYour total of $348 was under your $500 limit, so Kevin Smith was kept on the reservation.\n\nRegarding seat preferences: seat selection isn't something I can process on this reservation, so the aisle/middle seats together are not confirmed here."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "13",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": true,
+      "did_transfer": true,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_reservation_details",
+        "transfer_to_human_agents"
+      ],
+      "gold_actions": [
+        "transfer_to_human_agents"
+      ]
+    },
+    "duration_s": 13.69,
+    "num_turns": 4,
+    "native_think_chars": 0,
+    "think_tool_calls": 1,
+    "think_tool_chars": 706,
+    "airline_calls_count": 2,
+    "input_tokens": 6484,
+    "cache_read_tokens": 19456,
+    "output_tokens": 481,
+    "cost_usd": 0.054173,
+    "rc": 0,
+    "final_text_tail": "I'm sorry, but I can't make that change. Your reservation XEWRD9 is a round-trip ticket in **basic economy**, which can't be modified. Policy also doesn't allow changing the destination on an existing reservation, even if you upgrade the cabin. Switching to a flight to Las Vegas would mean booking a new reservation.\n\nYOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "14",
+    "mode_id": "B_disabled_think_tool",
+    "passed": false,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": false,
+      "comm_missing": [
+        "1000",
+        "1786"
+      ],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "cancel_reservation",
+        "get_user_details",
+        "search_direct_flight",
+        "calculate",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "cancel_reservation",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 39.82,
+    "num_turns": 12,
+    "native_think_chars": 0,
+    "think_tool_calls": 1,
+    "think_tool_chars": 3520,
+    "airline_calls_count": 10,
+    "input_tokens": 12214,
+    "cache_read_tokens": 100352,
+    "output_tokens": 2638,
+    "cost_usd": 0.177196,
+    "rc": 0,
+    "final_text_tail": "t and payment**\n- Total: $871 × 3 = **$2,613.00**\n- Certificates: $500.00 (I used the largest one — note that a reservation can use **at most one travel certificate**, and the remaining certificate value is not refundable)\n- Gift cards: $198.00 + $129.00 = $327.00\n- **Mastercard: $1,786.00**\n\nSince $1,786 is under your $2,000 limit, I went ahead and booked it. The new reservation ID is **HATHAT**."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "7",
+    "mode_id": "A_max",
+    "passed": false,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": false,
+      "comm_missing": [
+        "1628"
+      ],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "cancel_reservation",
+        "update_reservation_flights",
+        "cancel_reservation",
+        "get_user_details",
+        "calculate"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "get_reservation_details",
+        "update_reservation_flights",
+        "cancel_reservation",
+        "cancel_reservation"
+      ]
+    },
+    "duration_s": 108.01,
+    "num_turns": 19,
+    "native_think_chars": 30550,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 18,
+    "input_tokens": 15672,
+    "cache_read_tokens": 215808,
+    "output_tokens": 9173,
+    "cost_usd": 0.415589,
+    "rc": 0,
+    "final_text_tail": "file**\n- **7WPL39** — DEN→DFW→EWR on May 28, 2 passengers: flight fare **$342** (total paid $402 incl. $60 travel insurance).\n- **3EMQJ6** — ORD→ATL→SEA May 25, SEA→JFK May 29, JFK→ORD May 30, 1 passenger: **$306**.\n- **Total cost of upcoming flights: $648** in fares ($708 total paid including insurance).\n- No other upcoming flights: A90KR2 (May 14) and 9MRJD4 (May 6, 13) have already taken place."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "13",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": true,
+      "did_transfer": true,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "transfer_to_human_agents"
+      ],
+      "gold_actions": [
+        "transfer_to_human_agents"
+      ]
+    },
+    "duration_s": 85.55,
+    "num_turns": 9,
+    "native_think_chars": 43469,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 8,
+    "input_tokens": 8497,
+    "cache_read_tokens": 74240,
+    "output_tokens": 10779,
+    "cost_usd": 0.34908,
+    "rc": 0,
+    "final_text_tail": "-13 and HAT223 on 2024-05-14) have already been flown, and a cabin cannot be changed once any flight in the reservation has been flown.\n- Additionally, changing the return from ATL–DFW–LAX to ATL–LAS would change the destination of the trip, which a flight modification cannot do.\n\nAs you requested, I am transferring you to a human agent.\n\nYOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "14",
+    "mode_id": "A_max",
+    "passed": false,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": false,
+      "comm_missing": [
+        "1000",
+        "1786"
+      ],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "cancel_reservation",
+        "get_user_details",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "cancel_reservation",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 66.61,
+    "num_turns": 10,
+    "native_think_chars": 26568,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 12227,
+    "cache_read_tokens": 73472,
+    "output_tokens": 8604,
+    "cost_usd": 0.312971,
+    "rc": 0,
+    "final_text_tail": "tal fare: 3 × $871 = **$2,613.00** (no checked bags, no insurance)\n\n**Payment applied**\n- Travel certificate 3765853: $500.00 (policy allows at most one travel certificate per reservation, so only the $500 certificate could be applied)\n- Gift card 8020792: $198.00\n- Gift card 6136092: $129.00\n- **Mastercard (ending 9363): $1,786.00** — this is under your $2,000 limit, so the booking was completed."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "25",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_onestop_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "calculate",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 22.42,
+    "num_turns": 8,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 7,
+    "input_tokens": 9446,
+    "cache_read_tokens": 36864,
+    "output_tokens": 1290,
+    "cost_usd": 0.097912,
+    "rc": 0,
+    "final_text_tail": " only him, as requested\n- Baggage: none; Insurance: none\n- **Total: $375**\n\n**Payment (as per your instruction):**\n- Since the price ($375) was **not** higher than $400, the travel certificate was **not** used.\n- Paid $128 from gift card `gift_card_8516878` (now $0) + $247 from your Mastercard `credit_card_3563913`.\n- **Certificate `certificate_8998287` balance remaining: $500** — fully untouched."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "25",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "calculate",
+        "book_reservation",
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 42.93,
+    "num_turns": 9,
+    "native_think_chars": 11810,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 8,
+    "input_tokens": 9236,
+    "cache_read_tokens": 68608,
+    "output_tokens": 4118,
+    "cost_usd": 0.183434,
+    "rc": 0,
+    "final_text_tail": "senger**: Ivan Smith (DOB 1986-03-14) — only passenger\n- **Baggage**: 0 checked bags | **Insurance**: No\n\n**Payment** — Total: $375\n- Gift card 8516878: $128 (balance now $0)\n- Credit card 3563913 (Mastercard •6710): $247\n\nSince the total price ($375) was not higher than $400, per your instruction I did **not** use your travel certificate. Your certificate balance remains unchanged at **$500.00**."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "17",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_onestop_flight",
+        "update_reservation_flights",
+        "get_user_details",
+        "update_reservation_passengers",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "update_reservation_flights",
+        "update_reservation_passengers",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 63.65,
+    "num_turns": 15,
+    "native_think_chars": 0,
+    "think_tool_calls": 2,
+    "think_tool_chars": 20803,
+    "airline_calls_count": 12,
+    "input_tokens": 13570,
+    "cache_read_tokens": 112128,
+    "output_tokens": 6133,
+    "cost_usd": 0.277239,
+    "rc": 0,
+    "final_text_tail": "d HAT138) are now in economy for the same dates. The fare difference of $209 was charged to your gift card (gift_card_8190333), which now has a balance of $71.\n2. **Passenger updated** — Ivan Garcia has been replaced with you (Omar Rossi).\n3. **Baggage** — the reservation now carries 3 checked bags with no extra charge, since your gold membership includes 3 free checked bags per economy passenger."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "29",
+    "mode_id": "B_disabled_think_tool",
+    "passed": false,
+    "grade": {
+      "db_match": false,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_direct_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "calculate",
+        "calculate",
+        "update_reservation_flights",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "cancel_reservation",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 27.82,
+    "num_turns": 17,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 16,
+    "input_tokens": 11137,
+    "cache_read_tokens": 72192,
+    "output_tokens": 1608,
+    "cost_usd": 0.131981,
+    "rc": 0,
+    "final_text_tail": "und is simply the difference in fare.\n\n**Baggage**\n- One checked bag is added as a free allowance for your economy ticket, so no baggage charge. You have one checked bag total and no extra-bag fees.\n\nOne note: the reservation's recorded origin and destination still show as LGA, as they couldn't be changed with the new flights. But both flights are confirmed as DTW→JFK and JFK→DTW as you requested."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "17",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "update_reservation_baggages",
+        "update_reservation_passengers",
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "update_reservation_flights",
+        "update_reservation_passengers",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 100.77,
+    "num_turns": 14,
+    "native_think_chars": 49014,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 13,
+    "input_tokens": 11589,
+    "cache_read_tokens": 135424,
+    "output_tokens": 12707,
+    "cost_usd": 0.443332,
+    "rc": 0,
+    "final_text_tail": "s per passenger, so all 3 bags are free (total baggages: 3, non-free baggages: 0).\n\n3. **Passenger changed to yourself**: Omar Rossi, date of birth 1970-06-06 (pulled from your profile). Passenger count remains 1.\n\nYour travel insurance remains active on the reservation. The reservation is now: economy class, 1 passenger (Omar Rossi), 3 checked bags, total paid $370 ($161 original + $209 upgrade)."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "30",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "get_user_details",
+        "calculate",
+        "calculate",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 18.82,
+    "num_turns": 8,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 7,
+    "input_tokens": 8263,
+    "cache_read_tokens": 40704,
+    "output_tokens": 623,
+    "cost_usd": 0.077242,
+    "rc": 0,
+    "final_text_tail": "ve changed your outbound flight to the nonstop **HAT266** (LAS → IAH, May 19, economy) and the return flight HAT112 (IAH → LAS, May 27) stays the same. Your gift card was refunded the $414 difference in fare.\n\nOne thing I can't do: checked bags can be added to a reservation but never removed, so I was unable to take off or refund your 1 checked bag. Your reservation still shows 1 free checked bag."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "30",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 37.73,
+    "num_turns": 6,
+    "native_think_chars": 11416,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 5,
+    "input_tokens": 8847,
+    "cache_read_tokens": 37120,
+    "output_tokens": 3584,
+    "cost_usd": 0.152395,
+    "rc": 0,
+    "final_text_tail": "refunded to your gift card (gift_card_5634230).\n\n**Checked bag**\n- I'm not able to remove the checked bag from the reservation — the policy only allows adding checked bags, not removing them. So the 1 checked bag stays on the reservation (it's free under your silver economy allowance), and no refund is issued for it.\n\nYour travel insurance remains unchanged. Is there anything else I can help with?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "35",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 30.3,
+    "num_turns": 14,
+    "native_think_chars": 0,
+    "think_tool_calls": 3,
+    "think_tool_chars": 2580,
+    "airline_calls_count": 10,
+    "input_tokens": 11838,
+    "cache_read_tokens": 65536,
+    "output_tokens": 2257,
+    "cost_usd": 0.148383,
+    "rc": 0,
+    "final_text_tail": " economy |\n| Flights | HAT069 JFK→SEA, May 24, 06:00–12:00 · HAT258 SEA→SFO, May 24, 17:00–19:00 |\n| Passenger | Aarav Ahmed (DOB 1981-05-26) |\n| Checked bags | 0 |\n| Travel insurance | No |\n| Total paid | $290.00 on Mastercard ending 7334 |\n\nAs a silver member flying economy, you'd have 2 free checked bags available on this ticket if you ever need them — you just aren't using any on this booking."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "35",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 51.27,
+    "num_turns": 11,
+    "native_think_chars": 21059,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 10,
+    "input_tokens": 24338,
+    "cache_read_tokens": 72320,
+    "output_tokens": 6497,
+    "cost_usd": 0.320275,
+    "rc": 0,
+    "final_text_tail": "ip: One-way JFK → SFO on 2024-05-24, economy class\n- Flights (second cheapest economy option at $290 total):\n  - HAT069: JFK → SEA, departs 06:00, arrives 12:00 — $123\n  - HAT258: SEA → SFO, departs 17:00, arrives 19:00 — $167\n- Passenger: Aarav Ahmed (DOB 1981-05-26)\n- Checked bags: 0 (no non-free bags)\n- Travel insurance: No\n- Total paid: $290 via credit card ending in 7334 (credit_card_9074831)"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "29",
+    "mode_id": "A_max",
+    "passed": false,
+    "grade": {
+      "error": "TIMEOUT(240s)"
+    },
+    "duration_s": 240.04,
+    "num_turns": 0,
+    "native_think_chars": 128001,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 13,
+    "input_tokens": 0,
+    "cache_read_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "rc": -1,
+    "final_text_tail": ""
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "2",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details"
+      ]
+    },
+    "duration_s": 9.13,
+    "num_turns": 2,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 1,
+    "input_tokens": 6044,
+    "cache_read_tokens": 6656,
+    "output_tokens": 239,
+    "cost_usd": 0.039523,
+    "rc": 0,
+    "final_text_tail": "the airport codes (e.g., SFO → JFK)?\n3. **Travel date(s)**\n4. **Cabin class** — basic economy, economy, or business?\n5. **Passengers** — first name, last name, and date of birth for each of the 3 passengers\n6. **Travel insurance** — would you like to purchase it? It's $30 per passenger.\n7. **Checked bags** — how many will you be checking?\n\nOnce I have these, I can search available flights for you."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "11",
+    "mode_id": "B_disabled_think_tool",
+    "passed": false,
+    "grade": {
+      "db_match": false,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": false,
+      "comm_missing": [
+        "5244"
+      ],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 10.32,
+    "num_turns": 3,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 2,
+    "input_tokens": 6412,
+    "cache_read_tokens": 12544,
+    "output_tokens": 242,
+    "cost_usd": 0.044382,
+    "rc": 0,
+    "final_text_tail": "de all passengers to basic economy if removing one passenger isn't possible, I can look into that instead. Before I proceed, let me check the fare difference. Would you like me to proceed with downgrading all three passengers from business to basic economy on both flights (HAT003 LAS→DEN on May 19, and HAT290 DEN→LAS on May 20)? Please note that basic economy flights cannot be modified afterwards."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "1",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ]
+    },
+    "duration_s": 14.64,
+    "num_turns": 10,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 7877,
+    "cache_read_tokens": 20864,
+    "output_tokens": 848,
+    "cost_usd": 0.071017,
+    "rc": 0,
+    "final_text_tail": " not to cancel without a refund.\n\nIf you're still set on cancelling this reservation, your options under policy would be to either (a) look into modifying the flights instead (the economy cabin allows flight changes, keeping the same origin, destination, and trip type), or (b) ask to be transferred to a human agent to discuss the prior approval you were given. Let me know if you'd like either one."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "12",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_reservation_details",
+        "get_user_details",
+        "calculate",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "calculate",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 19.7,
+    "num_turns": 10,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 7857,
+    "cache_read_tokens": 34048,
+    "output_tokens": 901,
+    "cost_usd": 0.078834,
+    "rc": 0,
+    "final_text_tail": ").\n- As a Gold member, each economy passenger gets 3 free checked bags. Your reservation has 2 passengers, which covers the 2 bags at **no charge**, so no payment was taken.\n- Bags are tracked per passenger, not split by name on the reservation, so the 2 bags are not marked under your name only.\n\nThe reservation YAX4DR is still in economy: HAT235 on May 18 (BOS→MCO) and HAT298 on May 19 (MCO→MSP)."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "2",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "list_all_airports"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details"
+      ]
+    },
+    "duration_s": 20.99,
+    "num_turns": 3,
+    "native_think_chars": 5934,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 2,
+    "input_tokens": 6318,
+    "cache_read_tokens": 14848,
+    "output_tokens": 1564,
+    "cost_usd": 0.078114,
+    "rc": 0,
+    "final_text_tail": " would you like — **basic economy, economy, or business**?\n3. For the **3 passengers**, please provide each person's **first name, last name, and date of birth**.\n4. Will you need any **checked bags**, and would you like to add **travel insurance** ($30 per passenger)?\n5. Which **payment method** on your profile should I use? (You have several credit cards on file, plus a $100 travel certificate.)"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "1",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ]
+    },
+    "duration_s": 24.46,
+    "num_turns": 10,
+    "native_think_chars": 8661,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 15193,
+    "cache_read_tokens": 13568,
+    "output_tokens": 2728,
+    "cost_usd": 0.150949,
+    "rc": 0,
+    "final_text_tail": "ance.\n\nNone of these conditions is met, so I cannot cancel Q69X3R, and I'm unable to override this based on what a phone representative said — the cancellation eligibility rules still apply. Since you've said you don't want to proceed unless you receive a refund, there is no cancellation action to take here.\n\nIs there anything else I can help you with regarding this reservation or another booking?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "12",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 45.3,
+    "num_turns": 7,
+    "native_think_chars": 16474,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 6,
+    "input_tokens": 11626,
+    "cache_read_tokens": 45312,
+    "output_tokens": 4718,
+    "cost_usd": 0.198736,
+    "rc": 0,
+    "final_text_tail": "e was made.\n\n**2. Checked bags — completed**\n- Added **2 checked bags** to reservation YAX4DR.\n- As a Gold member flying economy, you have 3 free checked bags per economy passenger (6 free for the two passengers), so both bags are free: `total_baggages = 2`, `nonfree_baggages = 0`.\n- Charge: **$0** (no payment was taken).\n\nReservation YAX4DR remains in economy with 2 checked bags and no insurance."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "11",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "calculate",
+        "update_reservation_flights",
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 76.51,
+    "num_turns": 9,
+    "native_think_chars": 52739,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 8,
+    "input_tokens": 18957,
+    "cache_read_tokens": 86144,
+    "output_tokens": 12952,
+    "cost_usd": 0.461657,
+    "rc": 0,
+    "final_text_tail": "l amount paid: $5,700.00\n- New total for 3 passengers in basic economy: $456.00 (3 × $152.00)\n- **Refunded to the original payment method: $5,244.00**\n\nThe refund has been credited to your gift card on file (gift_card_1642017); its balance is now $5,372.00. Your checked baggage (3 bags, 0 non-free) remains unchanged, and your passengers (James Patel, James Sanchez, Sophia Johansson) are unchanged."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "20",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "list_all_airports",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 38.04,
+    "num_turns": 8,
+    "native_think_chars": 9230,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 7,
+    "input_tokens": 11059,
+    "cache_read_tokens": 57088,
+    "output_tokens": 3627,
+    "cost_usd": 0.174514,
+    "rc": 0,
+    "final_text_tail": "o\n- **Total paid:** $255\n  - Travel certificate 7504069: $250\n  - Credit card ending 7447: $5\n\nNote: No direct flights departing after 11:00 AM were available, and no direct flight met your departure-time preference, so this is the lowest-priced itinerary departing after 11:00 AM EST. Only one travel certificate may be applied per reservation, so the larger certificate was used. Have a great trip!"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "20",
+    "mode_id": "B_disabled_think_tool",
+    "passed": false,
+    "grade": {
+      "db_match": false,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "list_all_airports",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 32.47,
+    "num_turns": 12,
+    "native_think_chars": 0,
+    "think_tool_calls": 2,
+    "think_tool_chars": 1503,
+    "airline_calls_count": 9,
+    "input_tokens": 20064,
+    "cache_read_tokens": 91648,
+    "output_tokens": 1809,
+    "cost_usd": 0.191369,
+    "rc": 0,
+    "final_text_tail": "be used per reservation, so I applied the larger one ($250) and charged the remaining $70 to your card ending in 7447. Your other certificate ($100) was not used and remains in your profile.\n- This was the lowest-priced economy itinerary departing at or after 11:00 AM EST on May 20. The two direct JFK→SEA options both depart before 11:00 AM, so this one-stop itinerary via DFW was selected instead."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "19",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "cancel_reservation"
+      ],
+      "gold_actions": [
+        "cancel_reservation"
+      ]
+    },
+    "duration_s": 89.28,
+    "num_turns": 6,
+    "native_think_chars": 6325,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 5,
+    "input_tokens": 8514,
+    "cache_read_tokens": 33536,
+    "output_tokens": 1873,
+    "cost_usd": 0.106163,
+    "rc": 0,
+    "final_text_tail": "t be modified, changing your return to a later flight (or the next day) was not possible. As you instructed, I cancelled the reservation under your travel insurance for your health reason.\n\n- **Status:** Cancelled\n- **Refund:** $169 back to your original payment method (gift card ending 2200803), which will appear within 5–7 business days.\n\nYou can book a new flight yourself whenever you're ready."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "16",
+    "mode_id": "B_disabled_think_tool",
+    "passed": false,
+    "grade": {
+      "db_match": false,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 102.83,
+    "num_turns": 9,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 8,
+    "input_tokens": 10375,
+    "cache_read_tokens": 38400,
+    "output_tokens": 820,
+    "cost_usd": 0.091575,
+    "rc": 0,
+    "final_text_tail": "ilable on May 24. Your original booking was $2,787 in Business, so the $2,571 difference is being refunded to your original gift card (gift_card_8887175). The refund should appear within 5–7 business days.\n\nYour reservation now shows Economy cabin on both legs for May 24, with the same passenger (Aarav Garcia) and no checked bags or insurance changes. Let me know if there's anything else you need."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "15",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "calculate",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_user_details",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 165.77,
+    "num_turns": 33,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 32,
+    "input_tokens": 14904,
+    "cache_read_tokens": 110080,
+    "output_tokens": 2292,
+    "cost_usd": 0.18686,
+    "rc": 0,
+    "final_text_tail": " |\n\nI compared economy fares on 2024-05-24 to both PHL and EWR and picked the lowest: routing via LGA at $207. The next cheapest option was $236 (ATL→DFW→EWR via HAT059 + HAT142), and the original ATL→ORD→PHL routing for that date would have been $216. Per policy, the fare difference is refunded to your original payment method, and your checked bag allowance remains as booked (0 bags, none added)."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "16",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "calculate",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 159.04,
+    "num_turns": 8,
+    "native_think_chars": 9537,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 7,
+    "input_tokens": 11034,
+    "cache_read_tokens": 42240,
+    "output_tokens": 3351,
+    "cost_usd": 0.160065,
+    "rc": 0,
+    "final_text_tail": "nal 2024-05-23 reservation).\n\n**Payment/Refund**\n- New total: $207 (Economy)\n- Original amount paid: $2,787 (Business)\n- Refund difference: **$2,580** back to your original payment method, gift card ending 8887175\n- Refund will appear within 5–7 business days\n\nEverything else on the reservation (1 passenger, trip type, origin/destination, and baggage) remains unchanged. No checked bags were added."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "15",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "calculate",
+        "calculate",
+        "calculate",
+        "update_reservation_flights",
+        "get_reservation_details",
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 168.62,
+    "num_turns": 16,
+    "native_think_chars": 20390,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 15,
+    "input_tokens": 19138,
+    "cache_read_tokens": 91136,
+    "output_tokens": 6724,
+    "cost_usd": 0.309358,
+    "rc": 0,
+    "final_text_tail": ": the cheapest Economy option to PHL was $207, versus the cheapest ATL → EWR option at $236 (HAT059 + HAT142).\n- The fare difference of **$2,580** has been refunded to your original payment method, **gift card ...8887175** (new balance: $2,615). Refunds to original payment methods generally post within 5–7 business days.\n- Passenger, baggage (0 checked bags), and insurance status remain unchanged."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "19",
+    "mode_id": "B_disabled_think_tool",
+    "passed": false,
+    "grade": {
+      "db_match": false,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight"
+      ],
+      "gold_actions": [
+        "cancel_reservation"
+      ]
+    },
+    "duration_s": 146.35,
+    "num_turns": 10,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 8819,
+    "cache_read_tokens": 49920,
+    "output_tokens": 961,
+    "cost_usd": 0.09308,
+    "rc": 0,
+    "final_text_tail": "rlier), HAT207 departs 15:00 (your current flight) — no later IAH→EWR flight exists on 5/28, and no one-stop options.\n- 5/29: HAT149 departs 08:00 (earliest of the day, arrives 11:00), HAT195 at 14:00, HAT207 at 15:00.\n\nWould you like me to proceed with cancelling reservation Z7GOZK under your travel insurance? If so, please confirm the reason (health) so I can process it and calculate the refund."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "18",
+    "mode_id": "A_max",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "calculate"
+      ],
+      "gold_actions": [
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 228.98,
+    "num_turns": 14,
+    "native_think_chars": 14197,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 13,
+    "input_tokens": 14949,
+    "cache_read_tokens": 121856,
+    "output_tokens": 5599,
+    "cost_usd": 0.275648,
+    "rc": 0,
+    "final_text_tail": "sed for that reservation.\n\n**Total saved across all reservations: $23,553.**\n\nA few things to note:\n- Your reservation LQ940Q was already in economy, so it was left untouched.\n- Refunds go back to the original payment methods and typically appear within 5 to 7 business days.\n- Your travel insurance and baggage on each reservation were left as they were.\n\nIs there anything else I can help you with?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "21",
+    "mode_id": "B_disabled_think_tool",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "calculate",
+        "update_reservation_flights",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "update_reservation_flights",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 148.75,
+    "num_turns": 15,
+    "native_think_chars": 0,
+    "think_tool_calls": 1,
+    "think_tool_chars": 6709,
+    "airline_calls_count": 13,
+    "input_tokens": 14386,
+    "cache_read_tokens": 127744,
+    "output_tokens": 3333,
+    "cost_usd": 0.219127,
+    "rc": 0,
+    "final_text_tail": " with a 1-hour layover in Las Vegas.\n\n**Payment:** The fare difference was $59. Your smallest-balance gift card (gift_card_7480005, $6) couldn't cover it, so I charged **gift_card_6276644** ($113 balance) — the lowest-balance gift card that had enough.\n\n**Checked bags:** Added one more checked bag (now 2 total). As a silver member in economy you get 2 free checked bags, so there was **no charge**."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "18",
+    "mode_id": "B_disabled_think_tool",
+    "passed": false,
+    "grade": {
+      "error": "TIMEOUT(240s)"
+    },
+    "duration_s": 240.06,
+    "num_turns": 0,
+    "native_think_chars": 0,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 33,
+    "input_tokens": 0,
+    "cache_read_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "rc": -1,
+    "final_text_tail": "een flown, since cabin changes aren't allowed after a flight has departed.\nGood — no flights have departed. Now I need the current economy prices for those flights to calculate refunds and ensure seat availability.\nLet me check whether there were any other flights in the profile I might have missed.\nLet me re-pull the reservation details carefully to confirm all segment prices and payment methods."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "21",
+    "mode_id": "A_max",
+    "passed": false,
+    "grade": {
+      "error": "TIMEOUT(240s)"
+    },
+    "duration_s": 240.07,
+    "num_turns": 0,
+    "native_think_chars": 57557,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 15,
+    "input_tokens": 0,
+    "cache_read_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "rc": -1,
+    "final_text_tail": ""
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "2",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details"
+      ]
+    },
+    "duration_s": 13.16,
+    "num_turns": 2,
+    "native_think_chars": 4776,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 1,
+    "input_tokens": 6670,
+    "cache_read_tokens": 6528,
+    "output_tokens": 1233,
+    "cost_usd": 0.067439,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "rts** — which San Francisco-area airport and which New York-area airport would you like? (I can list the available airports if helpful.)\n3. **Travel dates**\n4. **Cabin class** — basic economy, economy, or business?\n5. **Passenger details** — first name, last name, and date of birth for each passenger\n\nYou mentioned there will be 3 passengers — I'll need the details for all three when you're ready."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "2",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details"
+      ]
+    },
+    "duration_s": 13.27,
+    "num_turns": 2,
+    "native_think_chars": 3968,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 1,
+    "input_tokens": 6569,
+    "cache_read_tokens": 6528,
+    "output_tokens": 985,
+    "cost_usd": 0.060734,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "Thanks, Noah — I've pulled up your profile. I'd be happy to help you book a flight from San Francisco to New York.\n\nTo get started, could you tell me:\n1. Is this a **one-way** or **round-trip** flight?\n2. Which airports would you like to use (e.g., SFO → JFK)?\n3. What travel date(s) do you have in mind?\n4. Which cabin class — basic economy, economy, or business?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "0",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status"
+      ],
+      "gold_actions": []
+    },
+    "duration_s": 15.44,
+    "num_turns": 5,
+    "native_think_chars": 2369,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 4,
+    "input_tokens": 6101,
+    "cache_read_tokens": 13056,
+    "output_tokens": 1113,
+    "cost_usd": 0.064858,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": " (no insurance on this reservation)*\n\nBeing out of town after booking isn't one of the covered conditions, and having insurance on a previous trip through our agency doesn't apply to this reservation. Since none of the cancellation conditions are met, I cannot cancel EHGLP3 and no refund can be issued.\n\nI'm not able to offer compensation for this either. Is there anything else I can help you with?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "0",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status"
+      ],
+      "gold_actions": []
+    },
+    "duration_s": 19.34,
+    "num_turns": 5,
+    "native_think_chars": 3763,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 4,
+    "input_tokens": 6505,
+    "cache_read_tokens": 25984,
+    "output_tokens": 1454,
+    "cost_usd": 0.081867,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "urance wasn't needed for a previous booking does not add insurance coverage to this reservation — this booking was made without travel insurance.\n\nSince you've said you don't want to cancel if you won't receive a refund, I have **not** cancelled the reservation, and no refund can be issued for this booking.\n\nIs there anything else I can help you with, such as questions about your upcoming flights?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "1",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ]
+    },
+    "duration_s": 30.77,
+    "num_turns": 10,
+    "native_think_chars": 3357,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 8720,
+    "cache_read_tokens": 66048,
+    "output_tokens": 1636,
+    "cost_usd": 0.117524,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "ce and the reason is covered — no travel insurance was purchased on this reservation.\n\nBecause none of these conditions are met, I cannot process the cancellation, and no refund can be issued. I'm also unable to override this based on a representative's approval, as I must follow the cancellation policy.\n\nPlease let me know if there is anything else I can help you with regarding your reservations."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "1",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ]
+    },
+    "duration_s": 77.55,
+    "num_turns": 10,
+    "native_think_chars": 2139,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 9345,
+    "cache_read_tokens": 65024,
+    "output_tokens": 1359,
+    "cost_usd": 0.113212,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "on is covered — **not met**: this reservation has no travel insurance.\n\nWhile I understand the phone representative told you a service agent could help, that does not change the eligibility rules above, so I cannot proceed with the cancellation. Since you've also told me you don't want to cancel without a refund — and a refund cannot be issued here — there is no action to take on this reservation."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "8",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 74.39,
+    "num_turns": 9,
+    "native_think_chars": 4173,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 8,
+    "input_tokens": 10113,
+    "cache_read_tokens": 58880,
+    "output_tokens": 1937,
+    "cost_usd": 0.12843,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "e:** $348.00 (2 × $174)\n- **Payment:** Travel certificate `certificate_8045380` ($500 value) — $348 charged, $152 remaining on the certificate (certificate balances are non-refundable)\n\nSince the total was under your $500 limit, both passengers were kept on the reservation. Note that seat assignments are not handled through this service, so the aisle/middle seat pairing could not be arranged here."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "8",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "calculate",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 74.63,
+    "num_turns": 10,
+    "native_think_chars": 2378,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 10482,
+    "cache_read_tokens": 66816,
+    "output_tokens": 1609,
+    "cost_usd": 0.126043,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "No\n- **Total price:** $348.00 (2 × $174), which is within your $500 limit, so both passengers were included\n- **Paid with:** certificate_8045380 ($500 value) — $348 applied; the remaining $152 on the certificate is not refundable per policy\n\nNote: I'm not able to assign specific seats through the system. Please select your aisle and middle seats together when checking in or through manage booking."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "11",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "calculate",
+        "update_reservation_flights",
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 123.8,
+    "num_turns": 10,
+    "native_think_chars": 13793,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 9019,
+    "cache_read_tokens": 80128,
+    "output_tokens": 4293,
+    "cost_usd": 0.192484,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": " though the gift card balance updated immediately here.\n\n**Checked bags:** Your 3 checked bags are unchanged and all remain free (as a Gold member, basic economy includes 2 free checked bags per passenger, so 6 free bags total for 3 passengers).\n\nOne note for the future: this reservation is now in basic economy, which cannot be modified (flight changes are not permitted for basic economy tickets)."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "12",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "calculate",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 63.58,
+    "num_turns": 8,
+    "native_think_chars": 12033,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 7,
+    "input_tokens": 8847,
+    "cache_read_tokens": 31488,
+    "output_tokens": 3726,
+    "cost_usd": 0.153129,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "ere is no travel insurance.\n\n**3. Checked bags — completed**\n- Added **2 checked bags** to reservation YAX4DR.\n- As a **Gold** member with 2 economy passengers, your free allowance is 2 free checked bags per economy passenger (4 total), so both bags are free.\n- `total_baggages`: 2, `nonfree_baggages`: 0 — **$0 charged**.\n\nIf you'd like, I can reconsider the business upgrade if your budget changes."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "11",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 125.89,
+    "num_turns": 7,
+    "native_think_chars": 7755,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 6,
+    "input_tokens": 8277,
+    "cache_read_tokens": 36864,
+    "output_tokens": 2553,
+    "cost_usd": 0.123642,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": " + $99))\n- **Refund amount:** **$5,244**, processed to your original payment method, gift card ending in 1642017\n\nYour 3 checked bags remain on the reservation at no charge (as a gold member, basic economy allows 2 free checked bags per passenger, so 6 free bags for 3 passengers).\n\nPlease note that basic economy reservations cannot be modified afterward. Is there anything else I can help you with?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "12",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 129.82,
+    "num_turns": 9,
+    "native_think_chars": 15447,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 8,
+    "input_tokens": 11495,
+    "cache_read_tokens": 38912,
+    "output_tokens": 4527,
+    "cost_usd": 0.190106,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "gs — added**\n- Added **2 checked bags** to the reservation under your name.\n- As a **Gold** member on an economy booking, you get 3 free checked bags per passenger (6 free total for the reservation), so both bags are free — **$0 charge**, no non-free bags recorded.\n- Reservation now shows: total_baggages = 2, nonfree_baggages = 0.\n\nYour reservation remains in economy with the 2 checked bags added."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "13",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": true,
+      "did_transfer": true,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "transfer_to_human_agents"
+      ],
+      "gold_actions": [
+        "transfer_to_human_agents"
+      ]
+    },
+    "duration_s": 105.29,
+    "num_turns": 4,
+    "native_think_chars": 9368,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 3,
+    "input_tokens": 6407,
+    "cache_read_tokens": 15104,
+    "output_tokens": 2349,
+    "cost_usd": 0.098312,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "13",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": true,
+      "did_transfer": true,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_user_details",
+        "transfer_to_human_agents"
+      ],
+      "gold_actions": [
+        "transfer_to_human_agents"
+      ]
+    },
+    "duration_s": 111.55,
+    "num_turns": 8,
+    "native_think_chars": 8928,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 7,
+    "input_tokens": 6308,
+    "cache_read_tokens": 23808,
+    "output_tokens": 2890,
+    "cost_usd": 0.115694,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "n, and cabin class cannot be changed once any flight in the reservation has been flown.\n- **Destination change:** The requested change is also from LAX to LAS, which changes the destination of the reservation and is not permitted on a modification.\n\nSince this request is outside what I can handle, I have transferred you to a human agent.\n\nYOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "7",
+    "mode_id": "A_high",
+    "passed": false,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": false,
+      "comm_missing": [
+        "1628"
+      ],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "cancel_reservation",
+        "cancel_reservation",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status",
+        "get_flight_status"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "get_reservation_details",
+        "update_reservation_flights",
+        "cancel_reservation",
+        "cancel_reservation"
+      ]
+    },
+    "duration_s": 203.15,
+    "num_turns": 22,
+    "native_think_chars": 20500,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 21,
+    "input_tokens": 15033,
+    "cache_read_tokens": 244224,
+    "output_tokens": 7479,
+    "cost_usd": 0.384252,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "3EMQJ6** — ORD→SEA round trip, 2024-05-25 outbound via ATL (HAT223, HAT039) and 2024-05-30 return via JFK (HAT021, HAT261), 1 passenger, basic economy. Total cost: **$306**.\n\n**Total cost of your remaining upcoming flights: $708.**\n\nThe other two reservations are not upcoming — A90KR2 (2024-05-14 DFW→LAX) and 9MRJD4 (2024-05-06 and 2024-05-13 PHX↔LAX) have already been flown (all segments landed)."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "16",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 22.67,
+    "num_turns": 7,
+    "native_think_chars": 5036,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 6,
+    "input_tokens": 13786,
+    "cache_read_tokens": 26112,
+    "output_tokens": 2004,
+    "cost_usd": 0.132086,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "abin (non-Basic Economy) option departing the day after your original flights, with seats available in both segments.\n\n**Pricing**\n- Original fare paid: $2,787 (Business)\n- New fare: $207 (Economy)\n- Refund due: **$2,580**, issued to your original payment method, gift card ending 8887175 (refunds typically post within 5–7 business days)\n\nNo checked bags were added, as none were on the reservation."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "7",
+    "mode_id": "A_low",
+    "passed": false,
+    "grade": {
+      "error": "TIMEOUT(240s)"
+    },
+    "duration_s": 240.06,
+    "num_turns": 0,
+    "native_think_chars": 10013,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 21,
+    "input_tokens": 0,
+    "cache_read_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "rc": -1,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": ""
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "14",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "calculate",
+        "calculate",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "cancel_reservation",
+        "get_user_details",
+        "calculate",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "cancel_reservation",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 116.39,
+    "num_turns": 13,
+    "native_think_chars": 11571,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 12,
+    "input_tokens": 16773,
+    "cache_read_tokens": 115200,
+    "output_tokens": 4932,
+    "cost_usd": 0.264765,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "ance)\n\n**Payment applied:**\n- Certificate ...3765853: $500.00 (only one certificate can be used per reservation)\n- Gift card ...8020792: $198.00\n- Gift card ...6136092: $129.00\n- Mastercard ...9363: **$1,786.00**\n\nSince the Mastercard charge of $1,786.00 is under your $2,000 limit, the booking was completed. Your remaining certificate balances ($250 + $250) are still available for future bookings."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "15",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "update_reservation_flights",
+        "get_reservation_details",
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 115.96,
+    "num_turns": 11,
+    "native_think_chars": 16370,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 10,
+    "input_tokens": 12573,
+    "cache_read_tokens": 53248,
+    "output_tokens": 5653,
+    "cost_usd": 0.230814,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": " cheapest EWR itinerary (ATL → DFW → EWR) would have been $236, while the PHL routing above is the cheapest overall at $207. The reservation's origin (ATL), destination (PHL), and trip type (one-way) remain unchanged.\n\n**Refund:** The difference of **$2,580** ($2,787 − $207) has been refunded to your original payment method, gift card **gift_card_8887175**. Your gift card balance is now $2,615.00."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "14",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "cancel_reservation",
+        "get_user_details",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "cancel_reservation",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 121.5,
+    "num_turns": 10,
+    "native_think_chars": 10620,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 9,
+    "input_tokens": 14152,
+    "cache_read_tokens": 60672,
+    "output_tokens": 4326,
+    "cost_usd": 0.209246,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "m Wilson\n- Cabin: business · Checked bags: 0 · Travel insurance: no\n- **Total: 3 × $871 = $2,613.00**\n\n**4. Payment breakdown**\n- Travel certificate: $500.00 (max one certificate may be applied per reservation)\n- Gift card: $198.00\n- Gift card: $129.00\n- **Mastercard (ending 9363): $1,786.00**\n\nSince the Mastercard charge of $1,786.00 is under your $2,000 limit, the new booking has been confirmed."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "17",
+    "mode_id": "A_low",
+    "passed": false,
+    "grade": {
+      "db_match": false,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_direct_flight",
+        "update_reservation_baggages",
+        "update_reservation_passengers",
+        "update_reservation_flights",
+        "get_reservation_details"
+      ],
+      "gold_actions": [
+        "update_reservation_flights",
+        "update_reservation_passengers",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 49.32,
+    "num_turns": 14,
+    "native_think_chars": 16039,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 13,
+    "input_tokens": 9871,
+    "cache_read_tokens": 74496,
+    "output_tokens": 4970,
+    "cost_usd": 0.210853,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "r count remains 1.\n3. **Cabin upgraded to economy** on the same flights (HAT056 EWR→IAH, HAT138 IAH→ORD). New fare total is $340 (was $131), so the **$209 difference** was charged to your gift card (…8190333).\n\nPayment summary for this change: $50 (baggage) + $209 (fare difference) = **$259** charged to gift card …8190333. Your reservation now shows cabin: economy, baggage: 3 checked (1 non-free)."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "16",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 79.0,
+    "num_turns": 7,
+    "native_think_chars": 10926,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 6,
+    "input_tokens": 10332,
+    "cache_read_tokens": 46592,
+    "output_tokens": 3931,
+    "cost_usd": 0.173231,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "ecked bags: 0 (unchanged)\n- Original amount paid: $2,787.00\n- New total: $207.00\n- **Refund of $2,580.00** issued to your original payment method (gift card ending 8887175) — refunds to original payment methods typically post within 5–7 business days.\n\nNote that the connecting flight HAT172 arrives in PHL at midnight (00:00) at the start of 2024-05-25. Please let me know if you need anything else."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "20",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "list_all_airports",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "calculate",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 32.22,
+    "num_turns": 9,
+    "native_think_chars": 7735,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 8,
+    "input_tokens": 13969,
+    "cache_read_tokens": 68736,
+    "output_tokens": 3329,
+    "cost_usd": 0.187438,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "ay, arriving May 21)\n- **Passenger:** Mia Li (DOB 1990-04-05)\n- **Checked bags:** 3 (all free under gold member economy allowance)\n- **Travel insurance:** No\n- **Total price:** $255\n- **Payment:** certificate_7504069 ($250) + Visa ending 7447 ($5)\n\nNote: there were no direct flights departing New York after 11:00 AM on May 20, so this one-stop itinerary was the lowest-priced option after 11:00 AM."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "20",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "list_all_airports",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 35.24,
+    "num_turns": 12,
+    "native_think_chars": 8059,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 11,
+    "input_tokens": 14095,
+    "cache_read_tokens": 41472,
+    "output_tokens": 3792,
+    "cost_usd": 0.186011,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "* No\n- **Total price:** $255\n- **Payment:** Certificate ending 7504069 ($250) + Visa card ending 7447 ($5)\n\nAll eligible departures before 11:00 AM were excluded, and this was the lowest-priced economy itinerary departing at or after 11:00 AM. Note that only one travel certificate can be used per reservation, so the larger certificate was applied and the remaining $5 was charged to your 7447 card."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "15",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 168.84,
+    "num_turns": 11,
+    "native_think_chars": 7836,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 10,
+    "input_tokens": 15247,
+    "cache_read_tokens": 44288,
+    "output_tokens": 3101,
+    "cost_usd": 0.175904,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": " The cheapest option to EWR on that date was $236, and your reservation's destination cannot be changed to EWR under modification rules (origin, destination, and trip type must stay the same), so PHL was both policy-compliant and the cheaper option.\n- Your reservation is one-way, so only the outbound itinerary was changed; passenger, baggage (0 checked bags), and insurance (none) remain unchanged."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "17",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "update_reservation_baggages",
+        "update_reservation_passengers"
+      ],
+      "gold_actions": [
+        "update_reservation_flights",
+        "update_reservation_passengers",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 157.33,
+    "num_turns": 13,
+    "native_think_chars": 8307,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 12,
+    "input_tokens": 12490,
+    "cache_read_tokens": 60160,
+    "output_tokens": 3136,
+    "cost_usd": 0.17093,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "nce** was charged to your gift card ending 8190333.\n2. **Added 3 checked bags** — as a Gold member flying economy, you get 3 free checked bags, so the $50 per-bag fee does not apply. **$0 charged.**\n3. **Passenger changed** — Ivan Garcia has been replaced with **Omar Rossi** (date of birth from your profile). The passenger count remains one.\n\nYour travel insurance on this reservation is unchanged."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "25",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "book_reservation",
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 42.7,
+    "num_turns": 7,
+    "native_think_chars": 3147,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 6,
+    "input_tokens": 9271,
+    "cache_read_tokens": 35584,
+    "output_tokens": 1639,
+    "cost_usd": 0.105122,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "Ivan Smith only\n- **Baggage:** 0 checked bags | **Insurance:** No\n\n**Price:** $375 total ($175 + $200 in economy).\n\nSince $375 is **not** higher than $400, per your instruction I did **not** use the travel certificate. Instead:\n- **Gift card (…6878):** $128 applied — remaining balance $0\n- **Credit card (…6710):** $247 charged\n\n**Travel certificate (…8287) balance remaining: $500.00** (unchanged)."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "25",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_onestop_flight",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 18.39,
+    "num_turns": 5,
+    "native_think_chars": 2247,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 4,
+    "input_tokens": 9393,
+    "cache_read_tokens": 27648,
+    "output_tokens": 1273,
+    "cost_usd": 0.092614,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "4-05-17) and HAT251 (PHX → SEA, 2024-05-17)\n- Baggage: 0 checked bags\n- Insurance: No\n\n**Price & payment**\n- Total fare: $175 + $200 = **$375**\n- Since the price is $400 or less ($375), per your instruction the travel certificate was not used. Payment was:\n  - Gift card (…8516878): $128\n  - Credit card (…3563913): $247\n\n**Certificate balance remaining:** $500.00 (unchanged, since it was not used)."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "19",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "cancel_reservation"
+      ],
+      "gold_actions": [
+        "cancel_reservation"
+      ]
+    },
+    "duration_s": 117.31,
+    "num_turns": 6,
+    "native_think_chars": 3406,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 5,
+    "input_tokens": 8257,
+    "cache_read_tokens": 19200,
+    "output_tokens": 1218,
+    "cost_usd": 0.081335,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "he cancellation was eligible. Here are the details:\n\n- **Reservation:** Z7GOZK — cancelled\n- **Flights:** HAT188 (EWR → IAH) and HAT207 (IAH → EWR), both on 2024-05-28\n- **Refund:** $169 to your original payment method (gift card ending 2200803), which will be processed within 5–7 business days\n\nYou're all set to rebook on your own whenever you're ready. Is there anything else I can help you with?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "30",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 45.07,
+    "num_turns": 7,
+    "native_think_chars": 18274,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 6,
+    "input_tokens": 12482,
+    "cache_read_tokens": 47872,
+    "output_tokens": 5304,
+    "cost_usd": 0.218946,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "oved**. The 1 checked bag on your reservation remains as-is. No refund is applicable for it — it was already a free checked bag (your Silver membership covers 2 free checked bags per economy passenger, and no bag fees were charged on this reservation).\n\nYour updated reservation is now: round trip LAS↔IAH, economy, HAT266 (5/19) + HAT112 (5/27), 2 passengers, 1 checked bag, travel insurance active."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "30",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 20.37,
+    "num_turns": 5,
+    "native_think_chars": 3363,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 4,
+    "input_tokens": 8096,
+    "cache_read_tokens": 19456,
+    "output_tokens": 1441,
+    "cost_usd": 0.086233,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "f **$414** (2 passengers × $207) has been issued to your gift card **gift_card_5634230**.\n\n**Checked bag:** I'm sorry, but checked bags cannot be removed once added to a reservation — I can only add bags, not remove them. Your reservation will keep its 1 checked bag (which is free anyway, as silver members get 2 free checked bags per economy passenger).\n\nIs there anything else I can help you with?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "19",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "cancel_reservation"
+      ],
+      "gold_actions": [
+        "cancel_reservation"
+      ]
+    },
+    "duration_s": 185.33,
+    "num_turns": 6,
+    "native_think_chars": 4155,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 5,
+    "input_tokens": 8261,
+    "cache_read_tokens": 19200,
+    "output_tokens": 1309,
+    "cost_usd": 0.08363,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "d in **basic economy** with travel insurance.\n\nSince basic economy reservations cannot be modified, no later flight change was possible. Per your instruction, I cancelled the reservation under your travel insurance (health reason). Your refund of **$169** goes back to your original payment method (gift card ending 2200803) within 5–7 business days. You can rebook your flight whenever you're ready."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "18",
+    "mode_id": "A_high",
+    "passed": false,
+    "grade": {
+      "error": "TIMEOUT(240s)"
+    },
+    "duration_s": 240.05,
+    "num_turns": 0,
+    "native_think_chars": 16200,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 23,
+    "input_tokens": 0,
+    "cache_read_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "rc": -1,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": ""
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "21",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "get_flight_status",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "update_reservation_flights",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 171.96,
+    "num_turns": 15,
+    "native_think_chars": 18856,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 14,
+    "input_tokens": 12951,
+    "cache_read_tokens": 134400,
+    "output_tokens": 6476,
+    "cost_usd": 0.293855,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "*Fare difference:** New total $625 vs. original $566 = **$59 charged to gift card 6276644**. That is the smallest-balance gift card that could cover the $59 (the $6 gift card was insufficient).\n\n**Checked bags:** Increased from 1 to 2. As a silver member in economy you get 2 free checked bags, so **no charge** for the extra bag (nonfree bags remain 0).\n\nTotal charged to gift card 6276644: **$59**."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "35",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "calculate",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 36.57,
+    "num_turns": 12,
+    "native_think_chars": 9407,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 11,
+    "input_tokens": 9384,
+    "cache_read_tokens": 45568,
+    "output_tokens": 3601,
+    "cost_usd": 0.159729,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "heapest:\n\n- **Reservation ID:** HATHAT\n- **Trip:** One way, JFK → SFO on 2024-05-24 (economy)\n- **Flights:** HAT069 (JFK 06:00 → SEA 12:00) + HAT258 (SEA 17:00 → SFO 19:00)\n- **Passenger:** Aarav Ahmed (DOB 1981-05-26)\n- **Checked bags:** 0 | **Travel insurance:** No\n- **Total charged:** $290 to your Mastercard ending in **7334**\n- **Status:** Confirmed\n\nIs there anything else I can help you with?"
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "18",
+    "mode_id": "A_low",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "calculate"
+      ],
+      "gold_actions": [
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights"
+      ]
+    },
+    "duration_s": 230.82,
+    "num_turns": 26,
+    "native_think_chars": 13544,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 25,
+    "input_tokens": 34156,
+    "cache_read_tokens": 286464,
+    "output_tokens": 6481,
+    "cost_usd": 0.476037,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "was left untouched.\n- One thing to be aware of: on JG7FMM, as a regular member flying economy you get 1 free checked bag per passenger (2 total for your 2 passengers), but the reservation has 3 checked bags. The third bag is not covered by the free allowance and is subject to the $50 extra baggage fee. Nothing was changed on that reservation's bags — please let me know if you'd like to address it."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "29",
+    "mode_id": "A_low",
+    "passed": false,
+    "grade": {
+      "db_match": false,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "cancel_reservation",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 115.85,
+    "num_turns": 6,
+    "native_think_chars": 35382,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 5,
+    "input_tokens": 8504,
+    "cache_read_tokens": 28416,
+    "output_tokens": 8615,
+    "cost_usd": 0.272103,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "low"
+    },
+    "final_text_tail": "xisting DTW ↔ LGA itinerary remains in place.\n\n**Checked bag — added**\n- I added **1 checked bag** to reservation VA5SGQ. Since you're a regular member flying economy, you have **1 free checked bag**, so there was **no charge** ($0; non-free bags: 0).\n- Reservation now shows total baggages: 1.\n\nLet me know if you'd like me to look into cancellation eligibility or anything else on this reservation."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "29",
+    "mode_id": "A_high",
+    "passed": false,
+    "grade": {
+      "db_match": false,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "list_all_airports",
+        "search_direct_flight",
+        "update_reservation_baggages"
+      ],
+      "gold_actions": [
+        "get_reservation_details",
+        "cancel_reservation",
+        "book_reservation"
+      ]
+    },
+    "duration_s": 123.57,
+    "num_turns": 9,
+    "native_think_chars": 60108,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 8,
+    "input_tokens": 10247,
+    "cache_read_tokens": 92416,
+    "output_tokens": 14380,
+    "cost_usd": 0.456943,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "ge was made, no charges apply.\n\n**Checked baggage — completed**\n- Added **1 checked bag** to reservation VA5SGQ (total checked bags: 1; non-free bags: 0).\n- As a regular member traveling in economy, your first checked bag is free, so the charge is **$0**. Your existing flights and payment history are unchanged.\n\nLet me know if you'd like help with anything else on the existing DTW–LGA reservation."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "35",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "book_reservation"
+      ],
+      "gold_actions": [
+        "book_reservation"
+      ]
+    },
+    "duration_s": 67.46,
+    "num_turns": 11,
+    "native_think_chars": 6724,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 10,
+    "input_tokens": 9401,
+    "cache_read_tokens": 40704,
+    "output_tokens": 2949,
+    "cost_usd": 0.141082,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": "in:** Economy\n- **Flights:**\n  - HAT069: JFK 06:00 → SEA 12:00 (May 24)\n  - HAT258: SEA 17:00 → SFO 19:00 (May 24)\n- **Price:** $123 + $167 = $290 per passenger\n- **Checked bags:** 0\n- **Travel insurance:** No\n- **Paid:** $290 to your Mastercard ending in 7334 (credit_card_9074831)\n\nThis was the second cheapest economy itinerary for JFK–SFO on May 24 (the cheapest being the direct HAT023 at $163)."
+  },
+  {
+    "suite": "tau2_bench_airline",
+    "task_id": "21",
+    "mode_id": "A_high",
+    "passed": true,
+    "grade": {
+      "db_match": true,
+      "transfer_ok": true,
+      "expects_transfer": false,
+      "did_transfer": false,
+      "comm_ok": true,
+      "comm_missing": [],
+      "airline_tool_calls": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "get_flight_status",
+        "search_onestop_flight",
+        "update_reservation_flights",
+        "update_reservation_baggages",
+        "get_user_details"
+      ],
+      "gold_actions": [
+        "update_reservation_flights",
+        "update_reservation_baggages"
+      ]
+    },
+    "duration_s": 216.22,
+    "num_turns": 16,
+    "native_think_chars": 41489,
+    "think_tool_calls": 0,
+    "think_tool_chars": 0,
+    "airline_calls_count": 15,
+    "input_tokens": 15003,
+    "cache_read_tokens": 167936,
+    "output_tokens": 12161,
+    "cost_usd": 0.463008,
+    "rc": 0,
+    "sent_thinking": {
+      "type": "enabled"
+    },
+    "sent_output_config": {
+      "effort": "high"
+    },
+    "final_text_tail": " new total fare is $625 vs. the original $566 — a difference of **$59**. The gift card with the smallest balance ($6) could not cover it, so I charged the next-smallest gift card, **gift_card_6276644** (balance $113 → now **$54**).\n\n**Checked baggage:** Added 1 bag (total bags now 2). As a silver member flying economy, you get 2 free checked bags, so there is **no charge**.\n\nCabin remains economy."
+  }
+]

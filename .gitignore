@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+tau2_runs/
+workspaces*/
+.DS_Store
+*.log
